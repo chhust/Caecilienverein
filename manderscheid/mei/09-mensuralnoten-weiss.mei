@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Mensuralzeichen, weiße Formen</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>Einzelne Zeichen mitten im Text, ohne Linien und Tonhöhe. pname und oct sind Platzhalter. Die Namen stehen nicht bei Manderscheid. Unsicher ist Nr. 6: Die hohle Raute mit Fähnchen kann die weiße Form der Semiminima oder der Fusa sein. Unsicher ist auch die Halsrichtung von Nr. 7.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 5, § 12</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="5" lines.visible="false" notationtype="mensural.white"/></staffGrp></scoreDef>
+  <section><staff n="1"><layer n="1">
+   <note xml:id="z09-1" pname="b" oct="4" dur="maxima" label="Maxima"/>
+   <note xml:id="z09-2" pname="b" oct="4" dur="longa" label="Longa"/>
+   <note xml:id="z09-3" pname="b" oct="4" dur="brevis" label="Brevis"/>
+   <note xml:id="z09-4" pname="b" oct="4" dur="semibrevis" label="Semibrevis"/>
+   <note xml:id="z09-5" pname="b" oct="4" dur="minima" stem.dir="down" label="Minima"/>
+   <note xml:id="z09-6" pname="b" oct="4" dur="semiminima" stem.dir="down" head.fill="void" label="Semiminima, hohl mit Fähnchen (unsicher)"/>
+   <note xml:id="z09-7" pname="b" oct="4" dur="semiminima" stem.dir="down" label="Semiminima, gefüllt"/>
+   <note xml:id="z09-8" pname="b" oct="4" dur="fusa" stem.dir="down" label="Fusa"/>
+  </layer></staff></section>
+ </score></mdiv></body></music>
+</mei>

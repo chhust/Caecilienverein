@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Mensuralzeichen, ausgefüllte Formen</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>Einzelne Zeichen in der Fußnote, ohne Linien und Tonhöhe. pname und oct sind Platzhalter. Die Namen stehen nicht bei Manderscheid.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 5, Fußnote zu § 12</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="5" lines.visible="false" notationtype="mensural.black"/></staffGrp></scoreDef>
+  <section><staff n="1"><layer n="1">
+   <note xml:id="z10-1" pname="b" oct="4" dur="maxima" label="Maxima"/>
+   <note xml:id="z10-2" pname="b" oct="4" dur="longa" label="Longa"/>
+  </layer></staff></section>
+ </score></mdiv></body></music>
+</mei>

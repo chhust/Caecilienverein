@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Ut queant laxis</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>Quadratnoten auf fünf Linien mit G-Schlüssel wie im Druck. Die fett gedruckten Silben ergeben Guidos Tonnamen. Nach der vierten Verszeile bricht der Druck mit "etc." ab.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 6, § 13</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="5" notationtype="neume"><clef shape="G" line="2"/></staffDef></staffGrp></scoreDef>
+  <section><staff n="1"><layer n="1">
+   <syllable><syl wordpos="s"><rend fontweight="bold">Ut</rend></syl><neume><nc pname="c" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="i" con="d">que</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">ant</syl><neume><nc pname="f" oct="4"/><nc pname="e" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="i" con="d">la</syl><neume><nc pname="d" oct="4"/><nc pname="e" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">xis</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <divLine form="maxima"/>
+   <syllable><syl wordpos="i" con="d"><rend fontweight="bold">re</rend></syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="m" con="d">so</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="m" con="d">na</syl><neume><nc pname="c" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">re</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="i" con="d">fi</syl><neume><nc pname="e" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">bris</syl><neume><nc pname="e" oct="4"/></neume></syllable>
+   <divLine form="maxima"/>
+   <syllable><syl wordpos="i" con="d"><rend fontweight="bold">mi</rend></syl><neume><nc pname="e" oct="4"/><nc pname="g" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">ra</syl><neume><nc pname="e" oct="4"/></neume></syllable>
+   <sb/>
+   <syllable><syl wordpos="i" con="d">ge</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="m" con="d">sto</syl><neume><nc pname="e" oct="4"/><nc pname="c" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">rum</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <divLine form="maxima"/>
+   <syllable><syl wordpos="i" con="d"><rend fontweight="bold">fa</rend></syl><neume><nc pname="f" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="m" con="d">mu</syl><neume><nc pname="g" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">li</syl><neume><nc pname="a" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="i" con="d">tu</syl><neume><nc pname="g" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="m" con="d">o</syl><neume><nc pname="f" oct="4"/><nc pname="d" oct="4"/></neume></syllable>
+   <syllable><syl wordpos="t">rum</syl><neume><nc pname="d" oct="4"/></neume></syllable>
+   <divLine form="finalis"/>
+  </layer></staff></section>
+ </score></mdiv></body></music>
+</mei>

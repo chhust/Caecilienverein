@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Kirchentonarten: Lydisch bis Hypomixolydisch</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>Im Druck stehen Notenköpfe ohne Hals und Zeitwert. MEI braucht aber einen Wert: Hohle Köpfe (Haupttöne) haben hier dur="2", gefüllte dur="4". Den Hals blendet stem.visible="false" aus.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 4, § 8</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="5" clef.shape="G" clef.line="2" notationtype="cmn"/></staffGrp></scoreDef>
+  <section>
+   <measure n="1" metcon="false" right="dbl"><staff n="1"><layer n="1"><note xml:id="m1an1" pname="f" oct="4" dur="2" stem.visible="false"/><note xml:id="m1an2" pname="g" oct="4" dur="4" stem.visible="false"/><note xml:id="m1an3" pname="a" oct="4" dur="4" stem.visible="false"/><note xml:id="m1an4" pname="b" oct="4" dur="4" stem.visible="false"/><note xml:id="m1an5" pname="c" oct="5" dur="2" stem.visible="false"/><note xml:id="m1an6" pname="d" oct="5" dur="4" stem.visible="false"/><note xml:id="m1an7" pname="e" oct="5" dur="4" stem.visible="false"/><note xml:id="m1an8" pname="f" oct="5" dur="2" stem.visible="false"/><space dur="4"/><space dur="4"/><space dur="4"/><space dur="2"/></layer><layer n="2"><space dur="2"/><space dur="4"/><space dur="4"/><space dur="4"/><note xml:id="m1bn1" pname="c" oct="4" dur="2" stem.visible="false"/><note xml:id="m1bn2" pname="d" oct="4" dur="4" stem.visible="false"/><note xml:id="m1bn3" pname="e" oct="4" dur="4" stem.visible="false"/><note xml:id="m1bn4" pname="f" oct="4" dur="2" stem.visible="false"/><note xml:id="m1bn5" pname="g" oct="4" dur="4" stem.visible="false"/><note xml:id="m1bn6" pname="a" oct="4" dur="4" stem.visible="false"/><note xml:id="m1bn7" pname="b" oct="4" dur="4" stem.visible="false"/><note xml:id="m1bn8" pname="c" oct="5" dur="2" stem.visible="false"/></layer></staff>
+    <dir staff="1" place="above" startid="#m1an1">5. Lydisch.</dir>
+    <dir staff="1" place="below" startid="#m1bn1">6. Hypolydisch.</dir>
+   </measure>
+   <measure n="2" metcon="false" right="end"><staff n="1"><layer n="1"><note xml:id="m2an1" pname="g" oct="4" dur="2" stem.visible="false"/><note xml:id="m2an2" pname="a" oct="4" dur="4" stem.visible="false"/><note xml:id="m2an3" pname="b" oct="4" dur="4" stem.visible="false"/><note xml:id="m2an4" pname="c" oct="5" dur="4" stem.visible="false"/><note xml:id="m2an5" pname="d" oct="5" dur="2" stem.visible="false"/><note xml:id="m2an6" pname="e" oct="5" dur="4" stem.visible="false"/><note xml:id="m2an7" pname="f" oct="5" dur="4" stem.visible="false"/><note xml:id="m2an8" pname="g" oct="5" dur="2" stem.visible="false"/><space dur="4"/><space dur="4"/><space dur="4"/><space dur="2"/></layer><layer n="2"><space dur="2"/><space dur="4"/><space dur="4"/><space dur="4"/><note xml:id="m2bn1" pname="d" oct="4" dur="2" stem.visible="false"/><note xml:id="m2bn2" pname="e" oct="4" dur="4" stem.visible="false"/><note xml:id="m2bn3" pname="f" oct="4" dur="4" stem.visible="false"/><note xml:id="m2bn4" pname="g" oct="4" dur="2" stem.visible="false"/><note xml:id="m2bn5" pname="a" oct="4" dur="4" stem.visible="false"/><note xml:id="m2bn6" pname="b" oct="4" dur="4" stem.visible="false"/><note xml:id="m2bn7" pname="c" oct="5" dur="4" stem.visible="false"/><note xml:id="m2bn8" pname="d" oct="5" dur="2" stem.visible="false"/></layer></staff>
+    <dir staff="1" place="above" startid="#m2an1">7. Mixolydisch.</dir>
+    <dir staff="1" place="below" startid="#m2bn1">8. Hypomixolydisch.</dir>
+   </measure>
+  </section>
+ </score></mdiv></body></music>
+</mei>

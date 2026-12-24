@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Quadratnoten im Vierliniensystem</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>C-Schlüssel auf der dritten Linie.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 5, § 11</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="4" notationtype="neume"><clef shape="C" line="3"/></staffDef></staffGrp></scoreDef>
+  <section><staff n="1"><layer n="1">
+   <syllable><neume><nc pname="b" oct="3"/></neume></syllable>
+   <syllable><neume><nc pname="g" oct="3"/></neume></syllable>
+   <syllable><neume><nc pname="a" oct="3"/></neume></syllable>
+   <syllable><neume><nc pname="f" oct="3"/></neume></syllable>
+   <syllable><neume><nc pname="g" oct="3"/></neume></syllable>
+   <syllable><neume><nc pname="b" oct="3"/></neume></syllable>
+   <syllable><neume><nc pname="c" oct="4"/></neume></syllable>
+   <divLine form="finalis"/>
+  </layer></staff></section>
+ </score></mdiv></body></music>
+</mei>

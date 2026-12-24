@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Griechische Tonleitern: Dorisch, Phrygisch</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>Im Druck stehen Notenköpfe ohne Hals und Zeitwert. MEI braucht aber einen Wert: Hohle Köpfe (Haupttöne) haben hier dur="2", gefüllte dur="4". Den Hals blendet stem.visible="false" aus.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 1, § 2</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="5" clef.shape="G" clef.line="2" notationtype="cmn"/></staffGrp></scoreDef>
+  <section>
+   <measure n="1" metcon="false" right="dbl"><staff n="1"><layer n="1"><note xml:id="m1n1" pname="e" oct="5" dur="2" stem.visible="false"/><note xml:id="m1n2" pname="d" oct="5" dur="4" stem.visible="false"/><note xml:id="m1n3" pname="c" oct="5" dur="4" stem.visible="false"/><note xml:id="m1n4" pname="b" oct="4" dur="4" stem.visible="false"/><note xml:id="m1n5" pname="a" oct="4" dur="2" stem.visible="false"/><note xml:id="m1n6" pname="g" oct="4" dur="4" stem.visible="false"/><note xml:id="m1n7" pname="f" oct="4" dur="4" stem.visible="false"/><note xml:id="m1n8" pname="e" oct="4" dur="2" stem.visible="false"/><note xml:id="m1n9" pname="d" oct="4" dur="4" stem.visible="false"/><note xml:id="m1n10" pname="c" oct="4" dur="4" stem.visible="false"/><note xml:id="m1n11" pname="b" oct="3" dur="4" stem.visible="false"/><note xml:id="m1n12" pname="a" oct="3" dur="2" stem.visible="false"/></layer></staff>
+    <dir staff="1" place="below" startid="#m1n1">1. Dorisch.</dir>
+    <dir staff="1" place="above" startid="#m1n5">5. Hypodorisch. Äolisch.</dir>
+    <bracketSpan staff="1" func="analytical" lform="solid" startid="#m1n1" endid="#m1n8"/>
+    <bracketSpan staff="1" func="analytical" lform="solid" startid="#m1n5" endid="#m1n12"/>
+   </measure>
+   <measure n="2" metcon="false" right="end"><staff n="1"><layer n="1"><note xml:id="m2n1" pname="d" oct="5" dur="2" stem.visible="false"/><note xml:id="m2n2" pname="c" oct="5" dur="4" stem.visible="false"/><note xml:id="m2n3" pname="b" oct="4" dur="4" stem.visible="false"/><note xml:id="m2n4" pname="a" oct="4" dur="4" stem.visible="false"/><note xml:id="m2n5" pname="g" oct="4" dur="2" stem.visible="false"/><note xml:id="m2n6" pname="f" oct="4" dur="4" stem.visible="false"/><note xml:id="m2n7" pname="e" oct="4" dur="4" stem.visible="false"/><note xml:id="m2n8" pname="d" oct="4" dur="2" stem.visible="false"/><note xml:id="m2n9" pname="c" oct="4" dur="4" stem.visible="false"/><note xml:id="m2n10" pname="b" oct="3" dur="4" stem.visible="false"/><note xml:id="m2n11" pname="a" oct="3" dur="4" stem.visible="false"/><note xml:id="m2n12" pname="g" oct="3" dur="2" stem.visible="false"/></layer></staff>
+    <dir staff="1" place="below" startid="#m2n1">2. Phrygisch.</dir>
+    <dir staff="1" place="above" startid="#m2n5">6. Hypophrygisch. Jonisch.</dir>
+    <bracketSpan staff="1" func="analytical" lform="solid" startid="#m2n1" endid="#m2n8"/>
+    <bracketSpan staff="1" func="analytical" lform="solid" startid="#m2n5" endid="#m2n12"/>
+   </measure>
+  </section>
+ </score></mdiv></body></music>
+</mei>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.1">
+ <meiHead>
+  <fileDesc>
+   <titleStmt><title>Neumen und ihre Bedeutung</title></titleStmt>
+   <pubStmt><date isodate="2026-12-15">15.12.2026</date></pubStmt>
+   <notesStmt><annot>Im Druck steht kein Schlüssel, die Quadratnoten zeigen nur die Bewegung. Verlässlich ist deshalb nur @loc (0 ist die unterste Linie, 1 der unterste Zwischenraum). Für die Darstellung braucht das Programm auch pname und oct. Dafür ist ein C-Schlüssel auf der dritten Linie angenommen. Die Namen der Neumen (@type) stehen nicht bei Manderscheid.</annot></notesStmt>
+   <sourceDesc><source><bibl>Paul Manderscheid, Abriß der Musikgeschichte, Düsseldorf: L. Schwann 1910, S. 4, § 11</bibl></source></sourceDesc>
+  </fileDesc>
+ </meiHead>
+ <music><body><mdiv><score>
+  <scoreDef><staffGrp><staffDef n="1" lines="4" notationtype="neume"><clef shape="C" line="3" visible="false"/></staffDef></staffGrp></scoreDef>
+  <section><staff n="1"><layer n="1">
+   <syllable><neume xml:id="neume1" type="virga" label="Virga"><nc loc="1" pname="g" oct="3"/></neume></syllable>
+   <syllable><neume xml:id="neume2" type="pes" label="Pes (Podatus)"><nc loc="1" pname="g" oct="3"/><nc loc="3" pname="b" oct="3"/></neume></syllable>
+   <syllable><neume xml:id="neume3" type="scandicus" label="Scandicus"><nc loc="1" pname="g" oct="3"/><nc loc="3" pname="b" oct="3"/><nc loc="5" pname="d" oct="4"/></neume></syllable>
+   <syllable><neume xml:id="neume4" type="clivis" label="Clivis (Flexa)"><nc loc="3" pname="b" oct="3"/><nc loc="1" pname="g" oct="3"/></neume></syllable>
+   <syllable><neume xml:id="neume5" type="climacus" label="Climacus"><nc loc="3" pname="b" oct="3"/><nc loc="2" pname="a" oct="3"/><nc loc="1" pname="g" oct="3"/></neume></syllable>
+   <syllable><neume xml:id="neume6" type="torculus" label="Torculus"><nc loc="1" pname="g" oct="3"/><nc loc="3" pname="b" oct="3"/><nc loc="1" pname="g" oct="3"/></neume></syllable>
+   <syllable><neume xml:id="neume7" type="pes-subbipunctis" label="Pes subbipunctis"><nc loc="1" pname="g" oct="3"/><nc loc="3" pname="b" oct="3"/><nc loc="2" pname="a" oct="3"/><nc loc="1" pname="g" oct="3"/></neume></syllable>
+  </layer></staff></section>
+ </score></mdiv></body></music>
+</mei>
